@@ -5,8 +5,8 @@ export const userConfig: Partial < UserConfig > = {
         title: '淳記餅鋪', // 替換原本的「活版印字」
         subtitle: 'Katzenkopf', // 替換原本的「Typography」
         author: '阿虎',
-        description: '你的網站簡介',
-        website: 'https://your-site.pages.dev/', // 部署後再換成你的網址
+        description: '這是阿虎的博客',
+        website: 'https://katzenkopf-blog.loveteshihiju27442.workers.dev/',
         socialLinks: [{
                 name: 'github',
                 href: 'https://github.com/zedranvan',
