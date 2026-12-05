@@ -21,7 +21,7 @@ export const userConfig: Partial < UserConfig > = {
             },
             // 也可以加 email、instagram、youtube 等（使用 Material Design Icons 名稱）
             {
-                name: ' M ',
+                name: 'gmail',
                 href: 'mailto:loveteshihiju27442@gmail.com',
             },
         ],

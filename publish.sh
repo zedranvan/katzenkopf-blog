@@ -12,5 +12,6 @@ if git diff --cached --quiet; then
 fi
 
 git commit -m "$msg"
+git pull --rebase
 git push
 echo "✅ 已推送到 GitHub，Cloudflare 約 1 分鐘內會自動更新網站！"
