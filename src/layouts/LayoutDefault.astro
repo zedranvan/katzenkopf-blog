@@ -54,17 +54,17 @@ const dark = themeConfig.appearance.theme === 'dark'
       /* 页面首次加载动画 */
       html.animation-prepared .transition-swup-header,
       html.animation-prepared .transition-swup-footer {
-        animation: fade-in-down 1s linear 1;
+        animation: fade-in-down 0.15s ease-out 1;
         --at-apply: 'lg-animate-name-fade-in-left';
       }
 
       html.animation-prepared .transition-swup-main {
-        animation: fade-in-down 1s linear 1;
+        animation: fade-in-down 0.15s ease-out 1;
       }
 
       @keyframes fade-in-down {
         0% {
-          transform: translateY(-1rem);
+          transform: translateY(-0.35rem);
           opacity: 0;
         }
         100% {
@@ -76,7 +76,7 @@ const dark = themeConfig.appearance.theme === 'dark'
       @keyframes fade-in-left {
         0% {
           opacity: 0;
-          transform: translateX(1rem);
+          transform: translateX(0.35rem);
         }
 
         100% {
@@ -88,15 +88,15 @@ const dark = themeConfig.appearance.theme === 'dark'
       /* 页面过渡动画 */
       html.is-animating .transition-swup-main {
         opacity: 0;
-        transform: translateY(-1rem);
+        transform: translateY(-0.35rem);
       }
       html.is-leaving .transition-swup-main {
         opacity: 0;
-        transform: translateY(1rem);
+        transform: translateY(0.35rem);
       }
       .transition-swup-main {
-        transition-duration: 0.5s;
-        transition-timing-function: linear;
+        transition-duration: 0.1s;
+        transition-timing-function: ease-out;
         transform: translateY(0);
         opacity: 1;
       }
