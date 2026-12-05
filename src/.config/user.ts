@@ -31,5 +31,9 @@ export const userConfig: Partial < UserConfig > = {
     },
     appearance: {
         locale: 'zh-tw', // 介面文字切換為繁體中文（原本預設是 zh-cn）
+        fonts: {
+            header: '"Noto Serif TC", "Source Han Serif TC", "Songti TC", serif',
+            ui: '"Noto Serif TC", "Source Han Serif TC", "Songti TC", serif',
+        },
     },
 }
