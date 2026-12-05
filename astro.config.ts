@@ -15,7 +15,7 @@ export default defineConfig({
     prefetchAll: true,
     defaultStrategy: 'hover',
   },
-  base: '/',
+  base: '/katzenkopf-blog',
   image: {
     service: passthroughImageService(),
   },

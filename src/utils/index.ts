@@ -64,3 +64,11 @@ export function getPathFromCategory(
   const mappingPath = category_map.find(l => l.name === category)
   return mappingPath ? mappingPath.path : category
 }
+
+export function withBase(path: string) {
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  if (!path || path.startsWith('http') || path.startsWith('mailto:')) {
+    return path
+  }
+  return `${base}${path.startsWith('/') ? path : `/${path}`}` || '/'
+}

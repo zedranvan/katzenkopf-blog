@@ -1,6 +1,6 @@
 media:
   input: public/images
-  output: /images
+  output: /katzenkopf-blog/images
 
 content:
   - name: journal

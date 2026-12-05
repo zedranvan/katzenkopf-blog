@@ -6,7 +6,7 @@ export const userConfig: Partial < UserConfig > = {
         subtitle: 'Katzenkopf', // 替換原本的「Typography」
         author: '阿虎',
         description: '這是阿虎的博客',
-        website: 'https://katzenkopf-blog.loveteshihiju27442.workers.dev/',
+        website: 'https://zedranvan.github.io/katzenkopf-blog/',
         socialLinks: [{
                 name: 'github',
                 href: 'https://github.com/zedranvan',
